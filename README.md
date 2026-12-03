@@ -42,7 +42,7 @@ Every question has `from` and `source`:
 
 - `quiz`: my graded Canvas reading quizzes (Quizzes 2–7 and 9–12). The syllabus says some quiz questions show up on the exams. Short-answer quiz questions are turned into multiple choice. Quiz 8 (Odyssey 21–24, Aeneid 1–2) has no attempt to review, so those readings use the other two sources.
 - `slides`: points covered on Prof. Haney's lecture slides (discussion questions, spot passages, terms).
-- `reading`: reading checks written for this page on plot points from the assigned texts.
+- `reading`: reading checks written for this page on plot points from the assigned texts. For Exam 3 they're written from the course's own translations (Bartsch's Aeneid, Miller's Ovid for the assigned line ranges, Nisetich's Antigone, Kitzinger's Medea), so names and wording match what was assigned.
 
 The real Testing Lab half also has matching and short-answer questions; this page only does multiple choice and true/false.
 

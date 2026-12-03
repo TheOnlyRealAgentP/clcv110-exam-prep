@@ -4,7 +4,7 @@ EX.week({
   short: "Met. 1–3",
   exam: 3,
   title: "Metamorphoses 1–3",
-  reading: "Ovid, Metamorphoses selections from Books 1–3 (Loeb, via HBLL)",
+  reading: "Ovid, Metamorphoses 1.1–4, 1.452–566, 2.833–875, 3.316–510 (Miller, Loeb)",
   lab: "",
   blurb: "Cohen's monster theory, Ovid's opening, Apollo and Daphne, Europa and the bull, Narcissus and Echo.",
   notes: [
@@ -19,11 +19,11 @@ EX.week({
     "**Vocabulary from Cohen:** *ataractic* = calming; *incendiary* = arousing violence or anger; *hierophant* = a priest who explains holy mysteries.",
     "**Différance (Jacques Derrida):** a play on French *différer*, “to differ” and “to defer.” Meaning isn't inside a word or sign; it comes from how it differs from other signs, and the final meaning keeps getting put off.",
     "**Ovid's opening:** “My mind is bent to tell of bodies changed into new forms,” from the world's beginning down to his own time. Exam 3 prompt 3 uses this line.",
-    "**Apollo and Daphne:** Apollo mocks Cupid's archery, so Cupid shoots Apollo with a **gold** arrow (love) and **Daphne**, daughter of the river god **Peneus**, with a **lead** one (flight). She wants to stay a virgin like Diana. Apollo chases her (“so the lamb flees the wolf”); she prays to her father and becomes a **laurel**. Apollo makes it his tree and the wreath of Roman triumphs. Class: she becomes the “monster” for his monstrous behavior; Rome is built on assault (Lucretia). Bernini's sculpture.",
-    "**Europa:** Jupiter takes the form of a gentle **white bull**, she climbs on his back, and he carries her over the sea. Her father is **Agenor**, king of Tyre. Titian and Moreau painted it.",
-    "**Tiresias** spent seven years as a woman, settled Jupiter and Juno's argument about whether men or women enjoy love more, was blinded by Juno and given prophecy by Jupiter. Asked if Narcissus would live long, he says: “If he never knows himself.”",
+    "**Apollo and Daphne:** Apollo, fresh from killing the **Python**, mocks Cupid's archery, so Cupid shoots Apollo with a **gold** arrow (love) and **Daphne**, daughter of the river god **Peneus**, with a **lead** one (flight). She wants to stay a virgin like Diana. Apollo chases her (“so the lamb flees the wolf”); she prays to her father and becomes a **laurel**. Apollo makes it his tree, the wreath of Roman triumphs and the guard at **Augustus' doors**. Class: she becomes the “monster” for his monstrous behavior; Rome is built on assault (Lucretia). Bernini's sculpture.",
+    "**Europa:** Jupiter takes the form of a gentle **white bull**, she climbs on his back, and he carries her over the sea. Her father is **Agenor**, king of Tyre. Ovid: “Majesty and love do not go well together.” Jupiter lands her on **Crete**; Agenor sends his son Cadmus to find her. Titian and Moreau painted it.",
+    "**Tiresias** struck two mating snakes and spent seven years as a woman, settled Jupiter and Juno's argument about whether men or women enjoy love more, was blinded by Juno and given prophecy by Jupiter. Asked if Narcissus would live long, he says: “If he never knows himself.”",
     "**Echo:** Juno cursed her to repeat only the last words she hears, for distracting Juno with chatter. She loves Narcissus, is rejected, and wastes away until only her voice is left.",
-    "**Narcissus:** spurns everyone. A rejected admirer prays he'll love and never have his love, and **Nemesis** grants it. He falls for his reflection in a pool and wastes into the flower. Plato: a reflection is the lowest tier of reality."
+    "**Narcissus:** spurns everyone. A rejected admirer prays he'll love and never have his love, and **Nemesis** grants it. At sixteen he falls for his reflection in a pool and wastes into a flower with a yellow center and white petals; Echo repeats his “Alas!” and “Farewell!” Plato: a reflection is the lowest tier of reality."
   ],
   questions: [
     {
@@ -188,6 +188,85 @@ EX.week({
       choices: ["Bodies changed into new forms", "The anger of a goddess", "The founding of Rome", "A man of many turns"],
       answer: 0,
       explain: "It promises a continuous song from the world's beginning down to Ovid's own day. Exam 3's third writing prompt quotes this line."
+    },
+    {
+      id: "w11-q17",
+      from: "reading",
+      source: "Reading check: Metamorphoses 1.452–566 (Miller)",
+      type: "mc",
+      prompt: "What had Apollo just done when he mocked Cupid's bow?",
+      choices: ["Killed the Python with his arrows", "Won a music contest", "Founded Delphi's games", "Rescued Daphne from a flood"],
+      answer: 0,
+      explain: "Proud of covering acres with the serpent's body, he tells Cupid to stick to his torch. Cupid answers that his arrow will pierce Apollo."
+    },
+    {
+      id: "w11-q18",
+      from: "reading",
+      source: "Reading check: Metamorphoses 1.452–566 (Miller)",
+      type: "mc",
+      prompt: "Which of Cupid's arrows hits Daphne?",
+      choices: ["A blunt arrow tipped with lead, which makes her flee love", "A sharp golden arrow, which makes her love Apollo", "A silver arrow that puts her to sleep", "None; Cupid only shoots Apollo"],
+      answer: 0,
+      explain: "The gold, sharp-pointed arrow kindles love (Apollo); the blunt lead one puts love to flight (Daphne)."
+    },
+    {
+      id: "w11-q19",
+      from: "reading",
+      source: "Reading check: Metamorphoses 1.452–566 (Miller)",
+      type: "mc",
+      prompt: "Besides crowning Roman generals, where does Apollo say the laurel will stand?",
+      choices: ["At Augustus' doors, guarding the civic crown of oak", "On the Trojan shore", "Over Daphne's father's river", "In Jupiter's temple at Olympia"],
+      answer: 0,
+      explain: "Ovid ties the myth to the emperor: laurels flanked the door of Augustus' house. The tree seems to nod its top in consent."
+    },
+    {
+      id: "w11-q20",
+      from: "reading",
+      source: "Reading check: Metamorphoses 2.833–875 (Miller)",
+      type: "mc",
+      prompt: "Ovid introduces Jupiter's disguise for Europa with which comment?",
+      choices: ["Majesty and love do not go well together", "Love conquers all", "The gods envy mortals", "Beauty is a curse"],
+      answer: 0,
+      explain: "So the king of the gods sets aside his majesty and scepter to become a bull. He reaches Crete with her, and her father Agenor sends his son Cadmus to search for her or face exile."
+    },
+    {
+      id: "w11-q21",
+      from: "reading",
+      source: "Reading check: Metamorphoses 3.316–510 (Miller)",
+      type: "mc",
+      prompt: "How did Tiresias come to live as a woman?",
+      choices: ["He struck two mating serpents with his staff", "Juno cursed him", "He bathed in a magic spring", "Jupiter switched him to settle a bet"],
+      answer: 0,
+      explain: "He was a woman for seven years; in the eighth he struck the same snakes again and changed back. That's why Jupiter and Juno asked him to judge their argument."
+    },
+    {
+      id: "w11-q22",
+      from: "reading",
+      source: "Reading check: Metamorphoses 3.316–510 (Miller)",
+      type: "mc",
+      prompt: "When Narcissus shouts “May I die before I give you power over me!”, what does Echo answer?",
+      choices: ["“I give you power over me!”", "“Die!”", "“Come!”", "Nothing at all"],
+      answer: 0,
+      explain: "She can only repeat his last words, so her answer turns his rejection into her plea. Then she hides in the woods and caves."
+    },
+    {
+      id: "w11-q23",
+      from: "reading",
+      source: "Reading check: Metamorphoses 3.316–510 (Miller)",
+      type: "mc",
+      prompt: "What do the mourners find instead of Narcissus' body?",
+      choices: ["A flower with a yellow center ringed by white petals", "A laurel tree", "A spring of water", "A stone statue"],
+      answer: 0,
+      explain: "Even in the underworld he keeps gazing at himself in the waters of the Styx. Echo repeats the mourners' laments."
+    },
+    {
+      id: "w11-q24",
+      from: "reading",
+      source: "Reading check: Metamorphoses 3.316–510 (Miller)",
+      type: "tf",
+      prompt: "Narcissus is sixteen years old, and many youths and maidens want him, but he rejects them all.",
+      answer: true,
+      explain: "His parents are the river god Cephisus and the nymph Liriope; Tiresias' prophecy about him is the first test of the seer's fame."
     }
   ]
 });

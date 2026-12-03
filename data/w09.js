@@ -10,7 +10,7 @@ EX.week({
   notes: [
     "**Imperial propaganda?** Virgil wrote under **Augustus**, whose Julian family claimed descent from Aeneas' son **Iulus** (= Ascanius). The poem keeps asking whether it praises Rome or questions it (Exam 3 prompt 1).",
     "**Pietas** = duty to family, duty to the gods, duty to country. “Pious Aeneas” is defined by it, often at personal cost.",
-    "**First line:** *Arma virumque cano*, “I sing of arms and the man.” The *Aeneid* answers both Homeric poems: Books 1–6 are the wandering (*Odyssey*), Books 7–12 the war in Italy (*Iliad*).",
+    "**First line:** *Arma virumque cano*, “I sing of arms and the man” (Bartsch: “My song is of war and a man: a refugee by fate”). The *Aeneid* answers both Homeric poems: Books 1–6 are the wandering (*Odyssey*), Books 7–12 the war in Italy (*Iliad*).",
     "**Three falls:** the fall of Troy, the (future) fall of Carthage, and the fall of the Roman Republic that Virgil lived through.",
     "**Why Juno hates the Trojans:** the Judgment of Paris, Ganymede, and the prophecy that Trojan descendants will one day destroy **Carthage**, her favorite city. She has Aeolus wreck the fleet.",
     "**Aeneas' first words** (1.92–101): he wishes he'd died at Troy. Survivor's guilt. Then to his men: “we're no strangers to misfortune… some god will end this too.”",
@@ -21,9 +21,14 @@ EX.week({
     {
       text: "**Book 2, the fall of Troy** (Aeneas tells it at Dido's banquet):",
       sub: [
-        "The horse is built with Athena's (Minerva's) help and left as an “offering to the gods.”",
+        "The horse is built with Athena's (Minerva's) help and left as an “offering to the gods.” Thymoetes says bring it in; Capys says burn it or throw it in the sea.",
+        "**Storm and landing (Book 1):** Juno bribes **Aeolus** with the nymph **Deiopea**; **Neptune** calms the sea. Aeneas lands with **seven ships** and shoots seven stags. Jupiter promises an **empire without end**. Dido bought the site of Carthage: as much land as a **bull's hide** cut in strips could circle (Byrsa).",
         "**Laocoön** is suspicious and hurls a spear at it; two sea serpents kill him and his sons, and the Trojans take it as a sign.",
-        "**Sinon**, left behind, uses lies and the fear of divine destruction to get the horse brought in.",
+        "**Laocoön** (Neptune's priest): “I fear Greeks, even bringing offerings.”",
+        "**Sinon**, left behind, claims Ulysses and Calchas picked him for sacrifice. The horse, he says, atones for the stolen **Palladium** and was built too big for Troy's gates. The horse balks four times at the gates, its belly clattering.",
+        "**Hector's ghost** hands Aeneas Troy's gods and the flame of Vesta. **Coroebus** has the men wear dead Greeks' armor; it gets them killed by Trojan spears.",
+        "**Pyrrhus** to Priam: “go tell my father of the evil deeds of his degenerate son.” Priam ends a headless trunk on the shore.",
+        "They meet at an **abandoned shrine of Ceres** by an old cypress. Aeneas won't touch the sacred objects until he's washed off the blood.",
         "**Cassandra** prophesies the truth, but Apollo cursed her never to be believed.",
         "Hector's ghost tells Aeneas to flee with Troy's gods. Aeneas fights anyway: “the one hope for the defeated is to hope for none” (2.354).",
         "**Pyrrhus** (Neoptolemus), Achilles' son, kills Priam's son Polites in front of him, then Priam at the altar. Priam says Achilles, unlike his son, respected a suppliant (2.533–44).",
@@ -221,6 +226,135 @@ EX.week({
       choices: ["The household gods (the Penates)", "Priam's crown", "The Palladium of Athena", "Hector's sword"],
       answer: 0,
       explain: "Aeneas' hands are stained from battle, so his father carries the sacred objects while Aeneas carries his father: pietas in one picture."
+    },
+    {
+      id: "w09-q20",
+      from: "reading",
+      source: "Reading check: Aeneid 1 (Bartsch)",
+      type: "mc",
+      prompt: "What does Juno offer Aeolus, king of the winds, to wreck the Trojan fleet?",
+      choices: ["The loveliest of her nymphs, Deiopea, as his wife", "A temple in Carthage", "Control of the sea", "The golden fleece"],
+      explain: "She has fourteen nymphs and promises him the loveliest. Neptune notices the storm he didn't order and calms it.",
+      answer: 0
+    },
+    {
+      id: "w09-q21",
+      from: "reading",
+      source: "Reading check: Aeneid 1 (Bartsch)",
+      type: "mc",
+      prompt: "After the storm, how many ships does Aeneas land with in Libya?",
+      choices: ["Seven", "Twenty", "Three", "Twelve"],
+      answer: 0,
+      explain: "Seven ships out of the whole fleet; he then shoots seven stags, one per ship. The rest turn up safe at Dido's court with Ilioneus."
+    },
+    {
+      id: "w09-q22",
+      from: "reading",
+      source: "Reading check: Aeneid 1 (Bartsch)",
+      type: "mc",
+      prompt: "In his prophecy to Venus, what does Jupiter promise the Romans?",
+      choices: ["An empire without end, with no limits of time or space", "Victory over Carthage within a year", "That Aeneas will become a god at Troy", "That Juno will destroy them"],
+      answer: 0,
+      explain: "Even Juno will come to favor “the people of the toga.” A Trojan Caesar named for Iulus will close the Gates of War, a nod to Augustus."
+    },
+    {
+      id: "w09-q23",
+      from: "reading",
+      source: "Reading check: Aeneid 1 (Bartsch)",
+      type: "mc",
+      prompt: "How did Dido get the land for Carthage?",
+      choices: ["She bought as much as a bull's hide cut into strips could circle", "Jupiter gave it to her in a dream", "She conquered it from Iarbas", "Aeneas won it for her"],
+      answer: 0,
+      explain: "The citadel is called Byrsa (“hide”) from that purchase. Venus, disguised as a huntress, tells Aeneas the story."
+    },
+    {
+      id: "w09-q24",
+      from: "reading",
+      source: "Reading check: Aeneid 2 (Bartsch)",
+      type: "mc",
+      prompt: "Laocoön's warning about the horse ends with which famous line?",
+      choices: ["“I fear Greeks, even bringing offerings.”", "“Our only refuge is to have no hope of refuge.”", "“Fortune favors the bold.”", "“Rage: Sing, Goddess.”"],
+      answer: 0,
+      explain: "Then he hurls his spear into the horse's belly, which groans. The second line is Aeneas to his men later that night (2.354)."
+    },
+    {
+      id: "w09-q25",
+      from: "reading",
+      source: "Reading check: Aeneid 2 (Bartsch)",
+      type: "mc",
+      prompt: "According to Sinon, why did the Greeks build the horse?",
+      choices: ["To atone to Athena for the theft of her statue, the Palladium", "As a gift for Priam's wedding", "To hide the Greek treasure", "Because Apollo's oracle demanded a horse sacrifice"],
+      answer: 0,
+      explain: "Ulysses and Diomedes stole the Palladium from Athena's shrine. Calchas said to build the horse so big it couldn't fit through Troy's gates, because inside the city it would protect Troy."
+    },
+    {
+      id: "w09-q26",
+      from: "reading",
+      source: "Reading check: Aeneid 2 (Bartsch)",
+      type: "mc",
+      prompt: "In Sinon's lie, why did he run away from the Greek camp?",
+      choices: ["Ulysses and Calchas had chosen him to be sacrificed for a safe voyage home", "He was in love with a Trojan woman", "Achilles' ghost ordered him to", "He was banished for stealing"],
+      answer: 0,
+      explain: "He says Ulysses hated him for vowing to avenge Palamedes and rigged the choice of victim. Priam pities him and frees him."
+    },
+    {
+      id: "w09-q27",
+      from: "reading",
+      source: "Reading check: Aeneid 2 (Bartsch)",
+      type: "mc",
+      prompt: "What does Hector's ghost give Aeneas in his dream?",
+      choices: ["Troy's holy rites and household gods, and the undying flame of Vesta", "His armor", "A map to Italy", "A warning about Dido"],
+      answer: 0,
+      explain: "Troy can't be saved; Aeneas must take its gods across the sea and build them great walls. Hector appears as he looked after Achilles dragged him."
+    },
+    {
+      id: "w09-q28",
+      from: "reading",
+      source: "Reading check: Aeneid 2 (Bartsch)",
+      type: "mc",
+      prompt: "Coroebus' plan during the sack goes wrong because",
+      choices: ["They put on dead Greeks' armor, and Trojans on the temple roof kill them by mistake", "Cassandra betrays them", "Pyrrhus recognizes Aeneas", "They get lost in the smoke"],
+      answer: 0,
+      explain: "It works at first. Then Coroebus, in love with Cassandra, charges to save her as she's dragged from Athena's shrine, and the Trojans see only Greek crests."
+    },
+    {
+      id: "w09-q29",
+      from: "reading",
+      source: "Reading check: Aeneid 2 (Bartsch)",
+      type: "mc",
+      prompt: "After Priam reproaches him, what does Pyrrhus say before killing him?",
+      choices: ["Go tell my father about the evil deeds of his degenerate son", "This is for Hector", "Achilles would have done the same", "The gods have willed it"],
+      answer: 0,
+      explain: "Priam has just said Achilles respected suppliants. Pyrrhus drags him slipping in Polites' blood to the altar. Priam ends as a headless trunk on the shore."
+    },
+    {
+      id: "w09-q30",
+      from: "reading",
+      source: "Reading check: Aeneid 2 (Bartsch)",
+      type: "mc",
+      prompt: "Which gods does Venus show Aeneas tearing Troy down?",
+      choices: ["Neptune, Juno, Pallas Athena and Jupiter", "Apollo and Artemis", "Mars and Venus herself", "Only Juno"],
+      answer: 0,
+      explain: "Neptune pries up the walls with his trident, Juno holds the Scaean Gates, Pallas the citadel, and Jupiter urges them on. Don't blame Helen or Paris, she says."
+    },
+    {
+      id: "w09-q31",
+      from: "reading",
+      source: "Reading check: Aeneid 2 (Bartsch)",
+      type: "mc",
+      prompt: "Where does Aeneas tell everyone to meet outside Troy?",
+      choices: ["An abandoned shrine of Ceres by an ancient cypress", "Hector's tomb", "The Greek ships", "Mount Olympus"],
+      answer: 0,
+      explain: "They take different paths. When they arrive, Creusa is missing, and Aeneas goes back into the burning city alone to search."
+    },
+    {
+      id: "w09-q32",
+      from: "reading",
+      source: "Reading check: Aeneid 2 (Bartsch)",
+      type: "tf",
+      prompt: "Creusa's ghost says she won't be enslaved by the Greeks, because the great mother of the gods keeps her in Troy.",
+      answer: true,
+      explain: "She won't serve a Greek woman: she is a Trojan and Venus' daughter-in-law. Three times he tries to hug her and she slips through his hands."
     }
   ]
 });

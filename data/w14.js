@@ -4,22 +4,24 @@ EX.week({
   short: "Medea",
   exam: 3,
   title: "Euripides' Medea",
-  reading: "Medea (Canvas scans)",
+  reading: "Euripides, Medea (trans. Rachel Kitzinger)",
   lab: "",
   blurb: "Jason's betrayal, Medea as a woman with no homeland, the one extra day, the poisoned gifts, the children, and the Sun's chariot.",
   notes: [
-    "**Backstory:** Medea, a princess of **Colchis** and granddaughter of the **Sun** (Helios), helped Jason win the Golden Fleece in exchange for his **eternal devotion**. She got him through the tasks (yoking fire-breathing bulls, plowing, fighting warriors sprung from dragon's teeth, the dragon guarding the fleece). In Iolcus she tricked the **daughters of Pelias into killing their father**, so the couple fled to **Corinth**.",
+    "**Backstory:** Medea, a princess of **Colchis** and granddaughter of the **Sun** (Helios), helped Jason win the Golden Fleece in exchange for his **eternal devotion**. She got him through the tasks (yoking fire-breathing bulls, plowing, fighting warriors sprung from dragon's teeth, the dragon guarding the fleece). She killed her brother **Apsyrtus** to slow her father's pursuit. In Iolcus she tricked the **daughters of Pelias into killing their father** (she showed them a chopped-up sheep coming back as a lamb), so the couple fled to **Corinth**. Their marriage rests on Jason's **oath and right hand**, not a Greek marriage contract.",
     "**Nurse's opening:** she wishes the Argo had never sailed, calls Medea a woman with no homeland, and warns the tutor to keep the **children** away: she's seen Medea look at them like a bull (lines 91–95).",
     "**What Jason has done:** left Medea to marry the daughter of **Creon, king of Corinth** (the quiz calls her Creusa; she's often named Glauce).",
     "**Medea's speech to the women of Corinth** (lines 230–251): women buy a husband with a dowry and then must obey him; men say women live safe at home while they fight, but she'd rather **stand behind a shield three times than give birth once**.",
-    "**Creon** orders her into exile out of fear of her cleverness. She begs and he gives her **one more day**. It's all she needs.",
+    "**Creon** orders her into exile out of fear of her cleverness. She begs and he gives her **one more day**. It's all she needs: “one day in which to make corpses of three enemies.” She reveres **Hecate**, and picks poison over fire or the knife. Jason's new match is a “Sisyphean marriage” (Sisyphus founded Corinth).",
     "**Chorus after she chooses revenge:** the world is turned upside down, **rivers flow uphill**, justice reversed; now songs will speak of men's faithlessness.",
-    "**Medea vs. Jason** (lines 446–628): Jason says he married for the children's security and that his real savior on the Argo was **Aphrodite**, not Medea; Medea lists everything she gave up for him.",
-    "**Aegeus**, king of Athens and childless, promises her refuge. That settles her plan.",
-    "**The plan:** the children carry a poisoned **robe and golden crown** to the princess. She burns and dies, and **Creon dies with her**, clinging to his daughter. Medea then kills **her own two sons** (lines 1021–1068 show her wavering).",
+    "**Medea vs. Jason** (lines 446–628): Jason says he married for the children's security and that his real savior on the Argo was **Aphrodite**, not Medea; Medea lists everything she gave up for him. Jason: she got Greece, law and fame in return; he married for money and royal brothers for the boys; “the female sex should not exist.” Medea: shamelessness is the worst human disease.",
+    "**Aegeus**, king of Athens, is coming from Delphi with a riddling oracle about having children. Medea promises him a cure, and he **swears by Earth and Sun** to shelter her if she gets to Athens on her own. That settles her plan: “to be mocked by enemies is not to be endured.”",
+    "**The fake reconciliation:** she apologizes to Jason (“we women are who we are”), weeps as the boys take his hand, and sends the robe and crown, heirlooms from the Sun. Her great speech wavers back and forth and ends: “my spirit is stronger than my plans.”",
+    "**The plan:** the children carry a poisoned **robe and golden crown** to the princess. She admires herself in a mirror, then burns, her flesh dripping like pine sap; **Creon dies with her**, stuck to the robe like ivy to a laurel. Medea then kills **her own two sons** (lines 1021–1068 show her wavering).",
     "**Chorus:** the **childless are happier than parents**, spared the worry and the grief.",
     "**Off-screen deaths:** Greek audiences hear the children's cries but don't see the killing. Seneca's Roman version kills the second son onstage.",
-    "**Ending:** Medea appears above the house in the **chariot of the Sun** with the bodies, a deus ex machina, and leaves for Athens. Jason is left with nothing. Last lines: the gods accomplish many unexpected things.",
+    "**Ending:** Medea appears above the house in the **chariot of the Sun** with the bodies, a deus ex machina, and leaves for Athens. Jason calls her a lioness worse than Scylla: “there isn't a woman in Greece who would have dared this.” She won't let him touch the bodies, will bury them at the temple of **Hera Akraia**, and prophesies he'll die struck by a piece of the **Argo**. Last lines: the gods accomplish many unexpected things.",
+    "**The introduction:** Euripides may have invented the filicide (earlier, the Corinthians killed the children); the play took third place in 431 B.C.; before this, the crane lifted only gods.",
     "**Seneca's Medea** ends with Jason telling her to ride through the heavens and bear witness that **there are no gods**."
   ],
   questions: [
@@ -208,6 +210,185 @@ EX.week({
       prompt: "Medea is the granddaughter of the Sun god.",
       answer: true,
       explain: "Her father Aeëtes, king of Colchis, is a son of Helios. That's why the Sun sends the chariot (and Medea reminds herself of her noble father, lines 401–409)."
+    },
+    {
+      id: "w14-q20",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "mc",
+      prompt: "How did Medea slow down her father when she fled Colchis with Jason?",
+      choices: ["She killed her brother Apsyrtus and scattered his body in the sea", "She set the palace on fire", "She drugged the guards", "She sank her father's ships with a storm"],
+      answer: 0,
+      explain: "Aeëtes stopped to gather the pieces. Jason throws it at her in the end: “You killed your brother at the hearth and boarded Argo.”"
+    },
+    {
+      id: "w14-q21",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "mc",
+      prompt: "What bond does Medea say Jason broke?",
+      choices: ["The oath of his right hand, sworn before the gods", "A written marriage contract", "A dowry agreement with her father", "A promise made to Aphrodite"],
+      answer: 0,
+      explain: "Theirs wasn't a normal Greek marriage, so the handshake and oaths are all she has. She calls on Themis, guardian of oaths."
+    },
+    {
+      id: "w14-q22",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "mc",
+      prompt: "Why does Creon say he's exiling Medea?",
+      choices: ["He fears her: she's clever, skilled in harmful arts, and has threatened his family", "Jason asked him to", "The oracle at Delphi ordered it", "She insulted his daughter at the wedding"],
+      answer: 0,
+      explain: "Medea answers that cleverness always earns envy. Creon admits “I don't have the spirit of a tyrant” and gives her the day anyway."
+    },
+    {
+      id: "w14-q23",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "mc",
+      prompt: "Which goddess does Medea say she reveres most, keeping her in the depths of her house?",
+      choices: ["Hecate", "Hera", "Aphrodite", "Athena"],
+      answer: 0,
+      explain: "Hecate, goddess of magic and witchcraft. Medea weighs fire, the knife, and poison, and picks poison, the skill she knows best."
+    },
+    {
+      id: "w14-q24",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "mc",
+      prompt: "Medea calls Jason's new marriage “Sisyphean” because",
+      choices: ["Sisyphus was an early king of Corinth", "It will never end", "Jason is rolling a stone uphill", "Sisyphus was Jason's father"],
+      answer: 0,
+      explain: "Corinth is the land of Sisyphus. Sisyphus' endless punishment in the underworld adds a second sting."
+    },
+    {
+      id: "w14-q25",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "mc",
+      prompt: "Which of these does Jason say in the big argument?",
+      choices: ["Mortals should get children some other way; there should be no female sex", "He still loves Medea more than the princess", "He never swore any oath", "The children aren't his"],
+      answer: 0,
+      explain: "He also offers her money and letters to his guest-friends. Medea: shamelessness is “the worst of all human diseases,” and why can't you test a man like gold?"
+    },
+    {
+      id: "w14-q26",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "mc",
+      prompt: "Where is Aegeus coming from when he meets Medea?",
+      choices: ["The oracle of Apollo at Delphi, asking how to have children", "A war in Thessaly", "His wedding in Corinth", "The court of Pelias"],
+      answer: 0,
+      explain: "The oracle told him not to “loose the wineskin's jutting foot” before reaching home; he's going to ask Pittheus of Troezen what it means. He swears by Earth and Sun to shelter her, but she must get to Athens on her own."
+    },
+    {
+      id: "w14-q27",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "mc",
+      prompt: "After Aegeus leaves, what reason does Medea give for killing her children?",
+      choices: ["To be mocked by enemies is not to be endured; it's the only way to wound Jason", "The gods demand it", "She fears they'll become tyrants", "Creon has ordered their deaths"],
+      answer: 0,
+      explain: "“Harsh with my enemies, gentle with my friends.” The chorus tries to forbid it; she says they haven't suffered as she has."
+    },
+    {
+      id: "w14-q28",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "mc",
+      prompt: "How does Medea get Jason to help deliver the gifts?",
+      choices: ["She pretends to apologize and agree his royal marriage was wise", "She threatens to curse him", "She tells him the gifts are from Aegeus", "She sends them secretly without him"],
+      answer: 0,
+      explain: "“We women are who we are.” She weeps when the boys take his right hand; Jason thinks it's about the marriage. She asks him to get the princess to keep the boys in Corinth."
+    },
+    {
+      id: "w14-q29",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "mc",
+      prompt: "Where did the robe and golden crown come from?",
+      choices: ["The Sun, Medea's grandfather, gave them to his descendants", "Jason won them in Colchis", "Aegeus brought them from Delphi", "Medea wove them herself"],
+      answer: 0,
+      explain: "Jason says the palace has plenty of gold; Medea: gifts persuade even gods, and gold beats words with men."
+    },
+    {
+      id: "w14-q30",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "mc",
+      prompt: "In her long speech to her sons, what does Medea call the cause of mankind's greatest ills?",
+      choices: ["Her spirit (passion) being stronger than her plans", "Gold", "The gods", "Marriage"],
+      answer: 0,
+      explain: "She keeps changing her mind: “Goodbye to those plans!” then “Do I want to be mocked?” She ends: “my spirit is stronger than my plans.”"
+    },
+    {
+      id: "w14-q31",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "mc",
+      prompt: "In the messenger's report, how does the princess first react to Medea's children?",
+      choices: ["She covers her eyes and turns away in disgust until Jason talks her round and she sees the gifts", "She welcomes them warmly", "She orders them out", "She asks for Medea"],
+      answer: 0,
+      explain: "Then she puts on the robe and crown, admires herself in a mirror, and the poison starts: foam at the mouth, fire from the crown, flesh dripping like pine sap."
+    },
+    {
+      id: "w14-q32",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "mc",
+      prompt: "How does Creon die?",
+      choices: ["He embraces his daughter's body and sticks to the robe like ivy to a laurel", "Medea stabs him", "He kills himself in grief", "The palace burns down on him"],
+      answer: 0,
+      explain: "When he tries to stand, the robe tears his old flesh from the bone. The messenger: what's mortal is but a shadow."
+    },
+    {
+      id: "w14-q33",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "mc",
+      prompt: "Which mother does the chorus name as the only one before Medea who killed her own children?",
+      choices: ["Ino, driven mad by Hera", "Niobe", "Clytemnestra", "Hecuba"],
+      answer: 0,
+      explain: "Ino leaped into the sea with them. Meanwhile the boys' cries come from inside the house."
+    },
+    {
+      id: "w14-q34",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "mc",
+      prompt: "What does Jason call Medea when he sees her in the chariot?",
+      choices: ["A lioness more savage than Tyrrhenian Scylla", "A Fury from Hades", "A second Clytemnestra", "A Gorgon"],
+      answer: 0,
+      explain: "“There isn't a woman in Greece who would have dared this.” Medea: call me lioness or Scylla if you like; she's wrung his heart."
+    },
+    {
+      id: "w14-q35",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "mc",
+      prompt: "What does Medea refuse Jason at the end?",
+      choices: ["The children's bodies, to bury or even touch", "A last word", "His share of the Golden Fleece", "Passage to Athens"],
+      answer: 0,
+      explain: "She'll bury them at the temple of Hera Akraia and found a rite in Corinth to atone for their deaths."
+    },
+    {
+      id: "w14-q36",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "mc",
+      prompt: "How does Medea prophesy Jason will die?",
+      choices: ["Struck on the head by a piece of the Argo", "Killed by Creon's kinsmen", "Drowned at sea", "Poisoned by his next wife"],
+      answer: 0,
+      explain: "A bad death for a bad man, after he's seen the bitter end of his marriage to her."
+    },
+    {
+      id: "w14-q37",
+      from: "reading",
+      source: "Reading check: Medea (Kitzinger)",
+      type: "tf",
+      prompt: "According to the reading's introduction, Euripides may have invented Medea killing her own children; in earlier versions the Corinthians killed them.",
+      answer: true,
+      explain: "It also says Medea took only third place in 431 B.C., and that before this play the stage crane had lifted only gods, never a mortal."
     }
   ]
 });

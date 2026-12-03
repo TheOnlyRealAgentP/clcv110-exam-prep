@@ -24,7 +24,10 @@ EX.exam({
     "**Covers:** Virgil's *Aeneid* Books 1–2, 4 and 6, Ovid's *Metamorphoses* (the selections from Books 1–6, 8 and 10), Sophocles' *Antigone* and Euripides' *Medea*. Lucretius and Romans are **not** on any exam.",
     "**Two halves:** the Testing Lab half (44 points, 45% of the exam) and the take-home written response (54 points, 55%). You can do either half first.",
     "**Testing Lab half:** multiple choice, true/false and matching, plus short answers (some one or two words, some a paragraph). Prof. Haney: if you've done the readings, come to class and looked over your reading quizzes, you'll do fine. Some quiz questions show up on the exam.",
-    "**Written response:** 2.5–3 pages, 12-point font, double spaced, MLA, arguing a claim on one of the prompts below. Open book and notes; internet allowed if you cite it. No AI.",
+    "**Written response:** 2.5–3 pages, Times New Roman or similar, 12-point, double spaced, arguing a claim on one of the prompts below. The Canvas assignment says book and notes are allowed but **no internet or AI**, except that prompt 3 invites outside research on modern topics if you cite it.",
+    "**What an A response does (from the assignment):** uses quotes and scenes from the text to argue the point, addresses counterarguments, and brings in concepts and themes from class. Cite scenes in parentheses, like *(ll. 1-39)* or *(18.112-3)* for book and line.",
+    "**Exactly what to know in Ovid** (from the daily class pages): Book 1: 1–4, 452–566 (opening, Apollo and Daphne). Book 2: 833–875 (Europa). Book 3: 316–510 (Tiresias, Echo and Narcissus). Book 4: 55–166 (Pyramus and Thisbe), 604–803 (Perseus, Atlas, Andromeda, Medusa). Book 5: 346–571 (Proserpina). Book 6: 1–145 (Arachne). Book 8: 152–235 (Minotaur, Ariadne, Daedalus and Icarus). Book 10: 1–85 (Orpheus and Eurydice), 243–297 (Pygmalion).",
+    "**Translations used in class:** Aeneid, Shadi Bartsch; Metamorphoses, Frank Justus Miller (Loeb); Antigone, Frank Nisetich (lines 1–680, then 681–end); Medea, Rachel Kitzinger (lines 1–730, then 731–end). Prof. Haney asks you not to use AI summaries; LitCharts and Course Hero are fine.",
     "**This page's practice exam** uses 40 questions in 60 minutes. The course doesn't post the Testing Lab half's length or time limit, so treat the clock as practice, not a prediction.",
     "**Short answers to have ready:** pietas, Cohen's monster theses, différance, what counts as an adaptation, how Perseus kills Medusa, the three-actor rule, agōn and kommos, deus ex machina."
   ],
@@ -45,6 +48,9 @@ EX.exam({
     "**Sinon** (not Sidon) is the Greek left behind to talk the Trojans into taking the horse.",
     "**Iulus = Ascanius**, Aeneas' son. Cupid takes his shape to make Dido fall in love.",
     "**Turnus** is the “new Achilles”; **Pallas** is the young ally Turnus kills, whose sword-belt makes Aeneas kill Turnus in the last lines.",
-    "**Medea escapes** in the Sun's chariot (her grandfather Helios): the deus ex machina. The children die offstage."
+    "**Medea escapes** in the Sun's chariot (her grandfather Helios): the deus ex machina. The children die offstage.",
+    "**Who hangs, who stabs:** Antigone hangs herself (a noose of woven silk); Haemon and Eurydice use swords. Dido falls on Aeneas' sword. Arachne hangs herself and becomes a spider.",
+    "**Two gates of Sleep:** horn for true dreams, ivory for false ones. Aeneas leaves the underworld through the ivory gate.",
+    "**Three judges/guards of the dead in Aeneid 6:** Minos (court for the wrongly condemned), Rhadamanthus (judges Tartarus), Tisiphone (the Fury at its gate)."
   ]
 });
